@@ -1,19 +1,28 @@
 <div align="center">
 
-<!-- Typing animation header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2800&pause=1200&color=00FF9C&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+DRACXX+%F0%9F%90%89;AppSec+Researcher+%26+Web+Pentester;Building+Python+Security+Tools;Bug+Hunter+%7C+Vulnerability+Discloser" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1200&color=00FF9C&center=true&vCenter=true&width=900&lines=root%40DR13X%3A~%24+whoami;DRACXX+%7C+AppSec+Researcher;Web+Pentest+%26+Vuln+Disclosure;Python+Security+Tooling" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-Hacking%20the%20Matrix-black?style=for-the-badge&logo=matrix&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Focus-AppSec%20%7C%20Web%20Pentest-0D1117?style=for-the-badge&logo=security&logoColor=00FF9C" />
+```
+██████╗ ██████╗  ██╗██████╗ ██╗  ██╗
+██╔══██╗██╔══██╗███║╚════██╗╚██╗██╔╝
+██║  ██║██████╔╝╚██║ █████╔╝ ╚███╔╝ 
+██║  ██║██╔══██╗ ██║ ╚═══██╗ ██╔██╗ 
+██████╔╝██║  ██║ ██║██████╔╝██╔╝ ██╗
+╚═════╝ ╚═╝  ╚═╝ ╚═╝╚═════╝ ╚═╝  ╚═╝
+```
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FOCUS-AppSec%20%7C%20Web%20Pentest-0D1117?style=for-the-badge&logoColor=00FF9C" />
+<img src="https://img.shields.io/badge/MODE-AUTHORIZED_ONLY-critical?style=for-the-badge&labelColor=0D1117" />
 <img src="https://komarev.com/ghpvc/?username=DR13X&style=for-the-badge&color=00FF9C&label=Profile+Views" />
 
 </div>
 
 ---
 
-### 🐉 Who am I?
+### `./identity`
 
 ```bash
 $ whoami
@@ -21,57 +30,60 @@ DRACXX (aka DR13X)
 
 $ cat /etc/motd
 AppSec Researcher | Web Pentesting & Vulnerability Disclosure
-Python Security Tooling Builder | Always learning, always breaking (ethically)
+Python Security Tooling | Always learning · always breaking (ethically)
+
+$ uname -a
+Curiosity/rolling · ethical-offensive · python-tooling
 ```
 
-I'm a cybersecurity enthusiast living at the intersection of **offensive security**, **application security**, and **building practical Python tools**.  
-Whether it's hunting bugs, simulating threats for education, or crafting recon scanners — I turn curiosity into code.
+I build **practical security tools**, hunt **web/app vulns**, and turn recon into code.  
+Scope first. Evidence second. Noise never.
 
-> *"The quieter you become, the more you are able to hear."* — and the more vulns you find 👀
+> *"The quieter you become, the more you are able to hear."*  
+> — and the more misconfigs you find.
 
 ---
 
-### 🔗 Connect with me
+### `./connect`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dracxx" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-DRACXX-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://www.linkedin.com/in/dracxx"><img src="https://img.shields.io/badge/LinkedIn-DRACXX-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://tryhackme.com/p/DR13X" target="_blank">
-    <img src="https://img.shields.io/badge/TryHackMe-DR13X-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
-  </a>
+  <a href="https://tryhackme.com/p/DR13X"><img src="https://img.shields.io/badge/TryHackMe-DR13X-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
   &nbsp;
-  <a href="https://github.com/DR13X" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-DR13X-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <a href="https://github.com/DR13X"><img src="https://img.shields.io/badge/GitHub-DR13X-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
 
-### 🛠️ Featured Projects
+### `./arsenal` — featured tooling
 
-| Project | Description |
-|---------|-------------|
-| **[capturethebug](https://github.com/DR13X/capturethebug)** | Web VAPT Report Automation Platform — turn ZAP, Nuclei & Nmap results into professional HTML/PDF/DOCX reports |
-| **[S3RECON](https://github.com/DR13X/S3RECON)** | Authorized cloud storage exposure recon for Amazon S3, GCS & Azure Blob (metadata-only, no destructive ops) |
-| **[Ghostsearch](https://github.com/DR13X/Ghostsearch)** | Passive + Active Reconnaissance Toolkit — WHOIS, DNS, CT logs, port scanning & banner grabbing |
-| **[DomainMapper](https://github.com/DR13X/DomainMapper)** | Authorized domain-to-infrastructure OSINT reconnaissance tool |
-| **[SentryForge](https://github.com/DR13X/SentryForge)** | AI-Driven Platform for Intelligent Web, Network, Server & IoT Penetration Testing |
-| **[CyberPulse](https://github.com/DR13X/CyberPulse)** | Lightweight cybersecurity news & intelligence CLI (great for Termux) |
+| Module | Role |
+|--------|------|
+| **[S3RECON](https://github.com/DR13X/S3RECON)** | Authorized cloud storage exposure recon — S3 · GCS · Azure · metadata-only · non-destructive |
+| **[capturethebug](https://github.com/DR13X/capturethebug)** | Web VAPT report automation — ZAP / Nuclei / Nmap → HTML · PDF · DOCX · JSON |
+| **[Ghostsearch](https://github.com/DR13X/Ghostsearch)** | Passive + active recon — WHOIS · DNS · CT logs · ports · banners |
+| **[DomainMapper](https://github.com/DR13X/DomainMapper)** | Domain → infrastructure OSINT mapping (authorized use) |
+| **[SentryForge](https://github.com/DR13X/SentryForge)** | AI-assisted authorized VAPT workbench (web · network · server · IoT) |
+| **[CyberPulse](https://github.com/DR13X/CyberPulse)** | Lightweight cyber intel / news CLI (Termux-friendly) |
 | **[Dracxx_Toolkit](https://github.com/DR13X/Dracxx_Toolkit)** | Personal security toolkit collection |
+
+```
+[+] scope-controlled     [+] detection-oriented
+[+] python-first         [+] operator-ready CLIs
+```
 
 ---
 
-### 🎯 Skills & Focus
+### `./stack`
 
 ```text
-┌─────────────────────────────────────────────────────────────┐
-│  🔍 Web Application Security     🐍 Python Security Tools   │
-│  🐞 Vulnerability Research        🛡️  AppSec & Secure Coding │
-│  🕵️  Bug Bounty & Disclosure      📡 Network / Recon        │
-│  🤖 AI-assisted Pentesting       📚 Continuous Learning     │
-└─────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│  🔍 Web App Security          🐍 Python Security Tooling     │
+│  🐞 Vulnerability Research    🛡️  AppSec & Secure Design     │
+│  🕵️  Disclosure / Bug Bounty  📡 Recon & OSINT               │
+│  🤖 AI-assisted Testing       📚 Labs · CTFs · Continuous    │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 <p align="center">
@@ -86,7 +98,7 @@ Whether it's hunting bugs, simulating threats for education, or crafting recon s
 
 ---
 
-### 📊 GitHub Stats
+### `./stats`
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DR13X&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&count_private=true" />
@@ -99,7 +111,7 @@ Whether it's hunting bugs, simulating threats for education, or crafting recon s
 
 ---
 
-### 🐍 Contribution Snake
+### `./snake`
 
 <div align="center">
   <picture>
@@ -109,29 +121,29 @@ Whether it's hunting bugs, simulating threats for education, or crafting recon s
   </picture>
 </div>
 
-> *The snake eats your commits. Feed it daily.* 🐍
+> *The snake eats commits. Feed it daily.* 🐍
 
 ---
 
-### 🎮 Fun Zone
+### `./ops_notes`
 
 <details>
-<summary>🖱️ Click me for a random cyber tip</summary>
+<summary>🖱️ operator tip</summary>
 
 <br/>
 
-> **Pro Tip:** Always check the `robots.txt` and `sitemap.xml` first.  
-> Sometimes the best vulns are hidden in plain sight (or in forgotten backup files).
+> Always start with `robots.txt`, `sitemap.xml`, and old backups.  
+> The loudest findings often hide in forgotten paths — not zero-days.
 
 </details>
 
 <details>
-<summary>🐉 DRACXX's daily mantra</summary>
+<summary>🐉 daily loop</summary>
 
-```text
+```bash
 while true; do
   learn
-  break
+  break    # ethically
   fix
   share
   sleep 1
@@ -142,27 +154,28 @@ done
 
 ---
 
-### 📬 Let's talk security
+### `./contact`
 
-- Found a cool project idea?  
-- Want to collaborate on security tooling?  
-- Just want to talk about the latest CVEs?
+- Tooling ideas / collab on security CLIs  
+- Vuln research chats / CVE rabbit holes  
+- Lab / CTF war stories  
 
-Hit me up on **[LinkedIn](https://www.linkedin.com/in/dracxx)** or drop a star on any of the repos above — it fuels the dragon 🐉
+→ **[LinkedIn](https://www.linkedin.com/in/dracxx)** · star a repo if something helped you 🐉
 
 ---
 
 <div align="center">
 
-**Thanks for stopping by!**  
-*Stay curious. Stay ethical. Stay dangerous (the good kind).*
-
-<br/>
+```
+┌──────────────────────────────────────────┐
+│  stay curious · stay ethical · stay scoped │
+└──────────────────────────────────────────┘
+```
 
 <img src="https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F%20%2B%20%E2%98%95%20by%20DRACXX-black?style=for-the-badge" />
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/Last%20updated-November%202026-00FF9C?style=flat-square" />
+<img src="https://img.shields.io/badge/Last%20updated-December%202026-00FF9C?style=flat-square" />
 
 </div>
