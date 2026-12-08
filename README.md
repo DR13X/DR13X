@@ -1,197 +1,104 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=1000&color=FF2A2A&center=true&vCenter=true&width=920&lines=root%40DR13X%3A~%23+id;uid%3D0(DRACXX)+gid%3D0(redteam);MISSION%3A+AUTHORIZED+OFFENSE;SCOPE+FIRST.+NOISE+NEVER." alt="Typing SVG" />
+```
+        ┌─────────────────────────┐
+        │  D R 1 3 X              │
+        │  ─────────              │
+        │  dracxx                 │
+        └─────────────────────────┘
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&duration=3000&pause=900&color=7C9CFF&center=true&vCenter=true&width=720&lines=AppSec+researcher;Web+pentesting+%26+disclosure;Python+security+tooling;Scope+first.+Proof+second." alt="typing" />
 
 <br/>
 
-```text
-    ██████╗ ██████╗  ██╗██████╗ ██╗  ██╗
-    ██╔══██╗██╔══██╗███║╚════██╗╚██╗██╔╝
-    ██║  ██║██████╔╝╚██║ █████╔╝ ╚███╔╝ 
-    ██║  ██║██╔══██╗ ██║ ╚═══██╗ ██╔██╗ 
-    ██████╔╝██║  ██║ ██║██████╔╝██╔╝ ██╗
-    ╚═════╝ ╚═╝  ╚═╝ ╚═╝╚═════╝ ╚═╝  ╚═╝
-
-         ▄︻デ══━一   R E D   T E A M   一━══デ︻▄
-              authorized offense · only
-```
-
-<img src="https://img.shields.io/badge/CLEARANCE-RED_TEAM-FF2A2A?style=for-the-badge&labelColor=0A0A0A" />
-<img src="https://img.shields.io/badge/RULE_ZERO-WRITTEN_SCOPE-critical?style=for-the-badge&labelColor=0A0A0A" />
-<img src="https://img.shields.io/badge/OPSEC-METADATA_ONLY-00FF41?style=for-the-badge&labelColor=0A0A0A" />
-<img src="https://komarev.com/ghpvc/?username=DR13X&style=for-the-badge&color=FF2A2A&label=VISITORS" />
+<img src="https://img.shields.io/badge/appsec-7C9CFF?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/web+pentest-7C9CFF?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/python+tools-7C9CFF?style=flat-square&labelColor=161B22" />
+<img src="https://komarev.com/ghpvc/?username=DR13X&style=flat-square&color=7C9CFF&label=views" />
 
 </div>
 
 ---
 
-### `[01] OPERATOR ID`
+**DRACXX** builds security tooling and researches application vulnerabilities — mostly web, mostly Python, always with written authorization.
 
-```bash
-# session dump
-$ id
-uid=0(DRACXX) gid=0(redteam) groups=0(appsec),1(web-pentest),2(tooling)
-
-$ cat /proc/self/status | head
-Name:	DR13X
-State:	R (running)
-Focus:	Web AppSec · Vuln Research · Offensive Tooling
-Mode:	Authorized engagements only
-
-$ cat /etc/issue
->>> No engagement without written scope.
->>> No data exfil. No destructive ops by default.
->>> Report. Remediate. Move on.
-```
-
-I operate at the edge of **application security** and **authorized offense**.  
-Build the scanner. Run the recon. Prove the impact. Write it up clean.
-
-> *Quiet hands. Loud findings. Zero noise.*
+I care about clean signal: scoped recon, reproducible findings, reports that engineers can act on. Less noise, more proof.
 
 ---
 
-### `[02] C2 CHANNELS`
+### work
+
+| Project | What it does |
+|---------|----------------|
+| [**S3RECON**](https://github.com/DR13X/S3RECON) | Cloud storage exposure recon for S3, GCS, and Azure. Metadata-only. No writes. Scope-enforced. |
+| [**Ghostsearch**](https://github.com/DR13X/Ghostsearch) | Passive and active recon — WHOIS, DNS, certificate transparency, ports, banners. |
+| [**capturethebug**](https://github.com/DR13X/capturethebug) | Turns ZAP, Nuclei, and Nmap output into structured VAPT reports (HTML / PDF / DOCX). |
+| [**DomainMapper**](https://github.com/DR13X/DomainMapper) | Domain-to-infrastructure mapping for authorized OSINT work. |
+| [**SentryForge**](https://github.com/DR13X/SentryForge) | AI-assisted workbench for authorized web, network, and IoT testing. |
+| [**CyberPulse**](https://github.com/DR13X/CyberPulse) | Lightweight cyber-intel CLI, usable on Termux. |
+| [**Dracxx_Toolkit**](https://github.com/DR13X/Dracxx_Toolkit) | Personal collection of security utilities. |
+
+---
+
+### focus
+
+```
+web application security
+vulnerability research & responsible disclosure
+python tooling for recon and reporting
+cloud misconfiguration (storage exposure)
+student workshops · CTF design · club leadership
+```
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dracxx"><img src="https://img.shields.io/badge/LinkedIn-DRACXX-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  &nbsp;
-  <a href="https://tryhackme.com/p/DR13X"><img src="https://img.shields.io/badge/TryHackMe-DR13X-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-  &nbsp;
-  <a href="https://github.com/DR13X"><img src="https://img.shields.io/badge/GitHub-DR13X-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=7C9CFF" />
+  <img src="https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnu-bash&logoColor=7C9CFF" />
+  <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=7C9CFF" />
+  <img src="https://img.shields.io/badge/Burp-161B22?style=flat-square&logo=burpsuite&logoColor=7C9CFF" />
+  <img src="https://img.shields.io/badge/OWASP-161B22?style=flat-square&logo=owasp&logoColor=7C9CFF" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=7C9CFF" />
 </p>
 
 ---
 
-### `[03] LOADOUT` — field tooling
-
-| Callsign | Mission |
-|----------|---------|
-| **[S3RECON](https://github.com/DR13X/S3RECON)** | Cloud bucket exposure recon — S3 / GCS / Azure · HEAD-first · metadata-only · no writes |
-| **[Ghostsearch](https://github.com/DR13X/Ghostsearch)** | Passive + active recon stack — WHOIS · DNS · CT · ports · banners |
-| **[capturethebug](https://github.com/DR13X/capturethebug)** | VAPT report forge — ZAP / Nuclei / Nmap → clean HTML · PDF · DOCX |
-| **[DomainMapper](https://github.com/DR13X/DomainMapper)** | Domain → infra OSINT map (scope-locked) |
-| **[SentryForge](https://github.com/DR13X/SentryForge)** | AI-assisted authorized VAPT workbench |
-| **[CyberPulse](https://github.com/DR13X/CyberPulse)** | Threat intel pulse CLI — Termux ready |
-| **[Dracxx_Toolkit](https://github.com/DR13X/Dracxx_Toolkit)** | Personal operator kit |
-
-```diff
-+ scope enforcement
-+ detection-first design
-+ no credential harvesting
-+ exit codes for CI / pipelines
-- spray-and-pray scanning
-- silent destructive modes
-```
-
----
-
-### `[04] TTP SURFACE`
-
-```text
-┌─────────────────── ATTACK SURFACE MAP ───────────────────┐
-│                                                          │
-│  [WEB]   Auth flaws · IDOR · business logic · SSRF       │
-│  [CLOUD] Public buckets · misconfig · over-permissive    │
-│  [RECON] Passive OSINT → active validation (scoped)      │
-│  [DEV]   Python CLIs · automation · report pipelines     │
-│  [LAB]   CTF design · student workshops · club leadership│
-│                                                          │
-└──────────────────────────────────────────────────────────┘
-```
+### elsewhere
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Burp-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nuclei-00FF41?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/dracxx"><img src="https://img.shields.io/badge/LinkedIn-dracxx-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://tryhackme.com/p/DR13X"><img src="https://img.shields.io/badge/TryHackMe-DR13X-212C42?style=flat-square&logo=tryhackme&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://github.com/DR13X"><img src="https://img.shields.io/badge/GitHub-DR13X-161B22?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-### `[05] TELEMETRY`
+### activity
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DR13X&show_icons=true&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=FF2A2A&icon_color=FF2A2A&text_color=FFFFFF&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DR13X&layout=compact&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=FF2A2A&text_color=FFFFFF" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DR13X&show_icons=true&theme=transparent&hide_border=true&title_color=7C9CFF&icon_color=7C9CFF&text_color=C9D1D9&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DR13X&layout=compact&theme=transparent&hide_border=true&title_color=7C9CFF&text_color=C9D1D9" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DR13X&theme=dark&hide_border=true&background=0A0A0A&stroke=FF2A2A&ring=FF2A2A&fire=FF2A2A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2A2A&sideLabels=AAAAAA&dates=666666" alt="Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DR13X&theme=transparent&hide_border=true&ring=7C9CFF&fire=7C9CFF&currStreakLabel=7C9CFF&sideLabels=8B949E&dates=6E7681&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="streak" />
 </div>
-
----
-
-### `[06] COMMIT SNAKE`
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DR13X/DR13X/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DR13X/DR13X/output/github-contribution-grid-snake.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/DR13X/DR13X/output/github-contribution-grid-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/DR13X/DR13X/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
-
-> *Snake eats commits. Starvation is not an option.*
-
----
-
-### `[07] FIELD NOTES`
-
-<details>
-<summary>▸ recon doctrine</summary>
-
-```text
-1. robots.txt / sitemap.xml first
-2. historical paths (gau / wayback) second
-3. auth + IDOR before flashy RCE hunts
-4. if it needs a write — you already failed the scope check
-```
-
-</details>
-
-<details>
-<summary>▸ daily kill chain (ethical)</summary>
-
-```bash
-while true; do
-  recon --passive
-  validate --in-scope
-  exploit --proof-only
-  report --clean
-  sleep $((RANDOM % 4))
-done
-```
-
-</details>
-
----
-
-### `[08] COMMS`
-
-Collab on tooling · vuln deep-dives · lab / CTF design · student workshops  
-
-**Link up:** [linkedin.com/in/dracxx](https://www.linkedin.com/in/dracxx)
 
 ---
 
 <div align="center">
 
-```text
-╔══════════════════════════════════════════╗
-║  NO SCOPE  →  NO SCAN                    ║
-║  NO PROOF  →  NO CLAIM                   ║
-║  NO ETHICS →  NO OPERATOR                ║
-╚══════════════════════════════════════════╝
-```
+*authorized work only · written scope · reproducible findings*
 
-<img src="https://img.shields.io/badge/OPERATOR-DRACXX%20%2F%20DR13X-FF2A2A?style=for-the-badge&labelColor=0A0A0A" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/LAST_SYNC-DEC_2026-FF2A2A?style=flat-square&labelColor=0A0A0A" />
+<sub>dec 2026</sub>
 
 </div>
