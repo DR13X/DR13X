@@ -20,7 +20,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0891B2&height=2&width=100%" width="100%"/>
 
-**AppSec researcher** focused on web application penetration testing, responsible vulnerability disclosure, and practical Python security tooling. CEHv13 certified. Discovered and disclosed authentication and password-recovery flaws (CWE-287, CWE-352, CWE-639/640) in live applications. Author of *BLACK OCTOBER 2026*, a technical research publication on global cyber incidents. Builds scope-controlled recon and exposure scanners — detection-oriented by design. Currently **President of the Cybersecurity Club** at Jain Deemed-to-be University, School of Computer Science and Information Technology; active in CTF design, student workshops, and technical leadership.
+**AppSec researcher** focused on web application penetration testing, responsible vulnerability disclosure, and practical Python security tooling. CEHv13 certified. Discovered and disclosed authentication and password-recovery flaws (CWE-287, CWE-352, CWE-639/640) in live applications. Author of [*BLACK OCTOBER 2026*](https://github.com/DR13X/Black_october_2026) — a technical research publication on global cyber incidents and emerging threats. Builds scope-controlled recon and exposure scanners — detection-oriented by design. Currently **President of the Cybersecurity Club** at Jain Deemed-to-be University, School of Computer Science and Information Technology; active in CTF design, student workshops, and technical leadership.
 
 <br/>
 
@@ -57,9 +57,9 @@
 <summary><img src="https://img.shields.io/badge/Research-Author%20%E2%80%94%20BLACK%20OCTOBER%202026-0891B2?style=for-the-badge&labelColor=0B0F19" alt="Book"/></summary>
 <br/>
 
-**Technical research publication (108 pages)**
+**Technical research publication** · [github.com/DR13X/Black_october_2026](https://github.com/DR13X/Black_october_2026)
 
-- Analysis of global cyber incidents, vulnerability classes, and defensive takeaways
+- In-depth investigation into critical vulnerabilities, zero-days, global cyberattacks, data breaches, and supply-chain compromises
 - Written for practitioners and students moving from theory into real-world context
 - Published under the DRACXX / DR13X research line
 
@@ -119,10 +119,11 @@
 | [**S3RECON**](https://github.com/DR13X/S3RECON) | `Python` `Async` `Cloud` | Authorized cloud storage exposure recon for Amazon S3, GCS, and Azure Blob. HEAD-first probes, region-aware, metadata-only, scope-enforced, non-destructive |
 | [**Ghostsearch**](https://github.com/DR13X/Ghostsearch) | `Python` `Recon` | Passive + active reconnaissance toolkit — WHOIS, DNS, CT logs, port scanning, banner grabbing |
 | [**capturethebug**](https://github.com/DR13X/capturethebug) | `Python` `Reporting` | Web VAPT report automation — converts ZAP, Nuclei, and Nmap results into professional HTML, PDF, DOCX, JSON, CSV |
+| [**Dracxx_Toolkit**](https://github.com/DR13X/Dracxx_Toolkit) | `Python` `AI` | AI-driven reconnaissance & vulnerability intelligence framework — detection only, exploitation disabled |
 | [**DomainMapper**](https://github.com/DR13X/DomainMapper) | `Python` `OSINT` | Authorized domain-to-infrastructure mapping for scoped OSINT work |
 | [**SentryForge**](https://github.com/DR13X/SentryForge) | `Python` `AI` | AI-assisted workbench for authorized web, network, server, and IoT testing |
 | [**CyberPulse**](https://github.com/DR13X/CyberPulse) | `Python` `CLI` | Lightweight cybersecurity news and intel CLI — Termux-friendly |
-| [**Dracxx_Toolkit**](https://github.com/DR13X/Dracxx_Toolkit) | `Python` | Personal security toolkit collection under the DR13X line |
+| [**Black_october_2026**](https://github.com/DR13X/Black_october_2026) | `Research` | Technical publication on global cyber incidents, zero-days, breaches, and emerging threats |
 
 <br/>
 
